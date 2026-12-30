@@ -1,0 +1,154 @@
+{
+  "replay": "byte-identical CSVs",
+  "windows": 10,
+  "spaced_windows": [
+    "w03",
+    "w04",
+    "w06",
+    "w07",
+    "w08",
+    "w09",
+    "w10"
+  ],
+  "original_collection": {
+    "archive_sha256": "fc04dc258ed36061db172deb5847f8eb66a937d677a89a1cd426da1ec94d4f86",
+    "original_files_preserved": 144,
+    "original_csvs_replayed_byte_for_byte": 14
+  },
+  "curve": {
+    "Soroban-only": {
+      "enabled_n": 270,
+      "selected_n": 0,
+      "nominal_n": 60,
+      "nominal_selected_n": 0
+    },
+    "All-routes": {
+      "enabled_n": 270,
+      "selected_n": 0,
+      "nominal_n": 60,
+      "nominal_selected_n": 0
+    }
+  },
+  "axis": {
+    "windows": [
+      "w06",
+      "w07",
+      "w08",
+      "w09",
+      "w10"
+    ],
+    "nominal_pairs": 30,
+    "matched": 30,
+    "same_ledger": 18,
+    "max_gap_seconds": 1.8205,
+    "max_ledger_gap": 1,
+    "retries": 0,
+    "book_responses": {
+      "ok": 30
+    },
+    "status_by_request": {
+      "CONTROL_direct": {
+        "success": 5
+      },
+      "FIXED_routed": {
+        "unfeasible": 30
+      },
+      "GROSS_routed": {
+        "unfeasible": 30
+      },
+      "HALF_routed": {
+        "success": 5,
+        "unfeasible": 10
+      },
+      "OUT_direct": {
+        "unfeasible": 30
+      },
+      "OUT_routed": {
+        "unfeasible": 30
+      },
+      "PLUS5_routed": {
+        "unfeasible": 30
+      }
+    }
+  },
+  "first_leg": {
+    "observed": 6,
+    "checked": 6,
+    "status_counts": {
+      "matched": 6
+    },
+    "max_error_atoms": 0,
+    "indirect_alternatives": 0,
+    "indirect_savings": 0,
+    "meets_cap": 0
+  },
+  "classic_route_check": {
+    "checked_direct": 270,
+    "max_direct_discrepancy_atoms": 1,
+    "missing_direct_records": [],
+    "direct_outside_tolerance": [],
+    "indirect_winners": [
+      "raw/w08/50-OUT.json.gz",
+      "raw/w08/50-GROSS.json.gz",
+      "raw/w08/50-PLUS5.json.gz",
+      "raw/w08/100-OUT.json.gz",
+      "raw/w08/500-HALF.json.gz"
+    ],
+    "w08_both_legs_pools_only_xlm": "529.5237302",
+    "w08_best_xlm": "458.6854354"
+  },
+  "utc_start": "2026-12-29T08:50:55.183Z",
+  "utc_end": "2026-12-30T09:31:55.044Z",
+  "counts": {
+    "audit": 270,
+    "axis_comparison": 60,
+    "axis_controls": 10,
+    "axis_depth": 30,
+    "axis_levels": 300,
+    "axis_quotes": 170,
+    "axis_summary": 6,
+    "axis_windows": 5,
+    "classic_control": 60,
+    "classic_routes": 270,
+    "dealer": 180,
+    "delay": 240,
+    "exact_in": 360,
+    "exact_out": 60,
+    "first_leg": 6,
+    "inventory": 60,
+    "quotes": 810,
+    "robustness": 12,
+    "scenarios": 720,
+    "split": 60,
+    "staging": 120,
+    "summary": 6,
+    "windows": 10
+  },
+  "nominal_comparisons": 60,
+  "stable_nominal_brackets": 34,
+  "late_or_missing_delayed_cases": 6,
+  "max_nominal_venue_midpoint_gap_seconds": 2.5125,
+  "classic_pool_covered_triplets": 189,
+  "classic_pool_best_triplets": 13,
+  "max_best_path_vs_direct_market_delta_atoms": {
+    "OUT": 4201572,
+    "GROSS": 2343137,
+    "HALF": 7763860,
+    "FIXED": 0,
+    "PLUS5": 255431
+  },
+  "unaligned_book_and_path": [],
+  "not_replayed_within_10_atoms": [],
+  "cross_checks": [
+    "Checked bid intervals, reserve coverage and Classic pool math for successive withdrawals.",
+    "Checked UI strings, scope, gross targets, direction, fees, margins, fixed inputs and medians.",
+    "Verified inventory cost components, marginal prices, netting steps and bracket sensitivity.",
+    "Replayed delayed dealer proceeds and the remaining second-sale volume against later bids.",
+    "Tested one atom below each Classic minimum, target margin and above each parity cap.",
+    "Rebuilt the five-window collection against its original file hashes.",
+    "Verified AXIS assets, strict amounts, fees, time gaps, unavailable routes and backed depth.",
+    "Compared Curve inclusion in each venue selection with the routes actually displayed.",
+    "Checked indirect path winners separately against the direct alternative in the same response."
+  ],
+  "caveat": "These checks verify arithmetic and saved quotes only. Trade execution, demand and actual dealer costs are unknown."
+}

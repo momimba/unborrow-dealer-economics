@@ -1,0 +1,6 @@
+# Optional rendering and packaging only. Core replay uses the Python standard library.
+reportlab==4.4.10
+pypdf==6.21.4
+Pillow==12.1.1
+fonttools==4.69.1
+Brotli==1.2.1

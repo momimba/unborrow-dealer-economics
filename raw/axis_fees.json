@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-29",
+  "source": "https://axis.markets/docs/learn/fees/",
+  "reference_month": "2026-09",
+  "trading_fee_bp": 0,
+  "settlement_commission_bp": 0,
+  "network_examples_xlm": {
+    "trade_1_order": "0.0030000",
+    "trade_8_orders": "0.0140000",
+    "trade_20_orders": "0.0320000",
+    "swap_2_markets_1_each": "0.0050000"
+  },
+  "limits": "Published Mainnet approximations exclude transaction size fees. The 20-order example illustrates costs outside the REST quote cap of 19. None is a measured fee. Order ID counts may include spares.",
+  "quote_source": "https://axis.markets/docs/developers/api/rest/",
+  "deployment": "https://axis.markets/docs/developers/networks/",
+  "soroswap_venue_list": "https://docs.soroswap.finance/aggregator/supported-amms"
+}

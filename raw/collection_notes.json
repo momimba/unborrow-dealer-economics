@@ -1,0 +1,14 @@
+{
+  "scope": "Operational notes for the joint benchmark. These are separate from the recorded market observations.",
+  "events": [
+    {
+      "window": "w07",
+      "utc_minute": "2026-12-29T16:50Z",
+      "source": "Horizon",
+      "phase": "before initial context",
+      "issue": "Two connection timeouts during initial public reads",
+      "paired_observations_saved": 0,
+      "resolution": "A public fee_stats check returned 200. A fresh capture started after recovery. No price was carried forward. The failures are not AXIS liquidity responses."
+    }
+  ]
+}

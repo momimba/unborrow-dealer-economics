@@ -1,0 +1,21 @@
+{
+  "debt_usdc": [50, 100, 500, 1000, 5000, 10000],
+  "synthetic_initial_hf": "1.50",
+  "min_hf": "1.0000100",
+  "soroban_resource_xlm_per_swap": "0.0100000",
+  "target_margin_bps": "5",
+  "cases": [
+    {"name": "base", "hours": "6", "apr": "pool", "rebalance_bps": "1"},
+    {"name": "prefunded", "hours": "0", "apr": "pool", "rebalance_bps": "0"},
+    {"name": "one_hour", "hours": "1", "apr": "pool", "rebalance_bps": "1"},
+    {"name": "one_day", "hours": "24", "apr": "pool", "rebalance_bps": "1"},
+    {"name": "ten_pct", "hours": "6", "apr": "0.10", "rebalance_bps": "1"},
+    {"name": "no_extra_rebalance", "hours": "6", "apr": "pool", "rebalance_bps": "0"},
+    {"name": "five_bp_rebalance", "hours": "6", "apr": "pool", "rebalance_bps": "5"},
+    {"name": "transfer", "hours": "6", "apr": "pool", "rebalance_bps": "1", "fixed_usdc": "0.05"},
+    {"name": "legacy_guard", "hours": "6", "apr": "pool", "rebalance_bps": "1", "guard": "legacy"},
+    {"name": "high_guard", "hours": "6", "apr": "pool", "rebalance_bps": "1", "guard": "max"},
+    {"name": "adverse_10", "hours": "6", "apr": "pool", "rebalance_bps": "1", "loss_bps": "10"},
+    {"name": "stress", "hours": "24", "apr": "0.20", "rebalance_bps": "5", "fixed_usdc": "0.05", "loss_bps": "10"}
+  ]
+}

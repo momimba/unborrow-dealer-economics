@@ -1,0 +1,5 @@
+# Keep the study and its SHA-256 manifest consistent across Git checkouts.
+* text=auto eol=lf
+*.gz binary
+*.pdf binary
+*.png binary

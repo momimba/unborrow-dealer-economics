@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Local quote log</title>
+  <style>
+    body {
+      margin: 4rem auto;
+      font: 18px system-ui;
+      max-width: 740px;
+      color: #0c2836;
+    }
+    pre {
+      padding: 1em;
+      background: #ecf7f5;
+      white-space: pre-wrap;
+    }
+    button {
+      font: inherit;
+      margin: 0 10px 0 0;
+      padding: 0.6em 1em;
+      color: white;
+      background: #124953;
+      border: 0;
+      border-radius: 4px;
+    }
+    button:disabled {
+      opacity: 0.42;
+    }
+    textarea {
+      display: block;
+      width: 100%;
+      margin: 1em 0;
+      min-height: 180px;
+      font: 14px monospace;
+    }
+    small {
+      color: #54717c;
+    }
+  </style>
+  <h1>Local quote log</h1>
+  <p>
+    Enter the public XLM to USDC quote visible on Soroswap. Each step also reads the corresponding Horizon
+    path and order book.
+  </p>
+  <pre id="plan">Reading plan</pre>
+  <h2 id="step">Loading</h2>
+  <button id="begin">Begin pair</button>
+  <label>Displayed quote (JSON)<textarea id="data" spellcheck="false"></textarea></label>
+  <p>Complete quote records autosave locally on entry.</p>
+  <button id="retry">Restart unsaved pair</button>
+  <p><small>This form stores research files locally. No accounts or transactions.</small></p>
+  <script>
+    const node = (x) => document.getElementById(x);
+    async function run(action) {
+      try {
+        const payload = action === 'log' ? JSON.parse(node('data').value) : null;
+        node('step').textContent = 'Reading Horizon';
+        for (const b of document.querySelectorAll('button')) b.disabled = true;
+        const res = action
+          ? await fetch('/action', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ action, payload }),
+            })
+          : await fetch('/status');
+        const result = await res.json();
+        if (result.error) throw Error(result.error);
+        node('data').value = '';
+        node('plan').textContent = JSON.stringify(result.next);
+        const done = result.next.done;
+        node('begin').disabled = done || result.step !== 'ready';
+        node('data').disabled = done || result.step === 'ready';
+        node('retry').disabled = done;
+        node('step').textContent = done
+          ? 'Complete'
+          : { ready: 'Ready', first: 'Quote one', second: 'Quote two' }[result.step];
+      } catch (e) {
+        node('step').textContent = 'Error';
+        node('plan').textContent = e.message;
+        node('retry').disabled = false;
+      }
+    }
+    node('data').oninput = () => {
+      let q;
+      try {
+        q = JSON.parse(node('data').value);
+      } catch {
+        return;
+      }
+      if (q.mode && q.end && q.txt && q.io && q.protocols && !node('data').disabled) {
+        node('data').disabled = true;
+        run('log');
+      }
+    };
+    for (const id of ['begin', 'retry']) node(id).onclick = () => run(id);
+    run();
+  </script>
+</html>

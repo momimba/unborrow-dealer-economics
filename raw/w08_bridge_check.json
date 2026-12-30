@@ -1,0 +1,116 @@
+{
+  "window": "w08",
+  "purpose": "Test whether both Classic pools alone could explain the XLM to XRP to USDC quote. Order books for these two legs are unavailable for the quoted ledger.",
+  "pools": [
+    {
+      "url": "https://horizon.stellar.org/liquidity_pools?reserves=native,XRP:GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+      "date": "Tue, 29 Dec 2026 18:52:33 GMT",
+      "ledger": 66255769,
+      "data": {
+        "_links": {
+          "self": {
+            "href": "https://horizon.stellar.org/liquidity_pools?cursor=&limit=10&order=asc&reserves=native%2CXRP%3AGBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"
+          },
+          "next": {
+            "href": "https://horizon.stellar.org/liquidity_pools?cursor=f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e&limit=10&order=asc&reserves=native%2CXRP%3AGBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"
+          },
+          "prev": {
+            "href": "https://horizon.stellar.org/liquidity_pools?cursor=f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e&limit=10&order=desc&reserves=native%2CXRP%3AGBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"
+          }
+        },
+        "_embedded": {
+          "records": [
+            {
+              "_links": {
+                "self": {
+                  "href": "https://horizon.stellar.org/liquidity_pools/f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e"
+                },
+                "transactions": {
+                  "href": "https://horizon.stellar.org/liquidity_pools/f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e/transactions{?cursor,limit,order}",
+                  "templated": true
+                },
+                "operations": {
+                  "href": "https://horizon.stellar.org/liquidity_pools/f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e/operations{?cursor,limit,order}",
+                  "templated": true
+                }
+              },
+              "id": "f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e",
+              "paging_token": "f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e",
+              "fee_bp": 30,
+              "type": "constant_product",
+              "total_trustlines": "230",
+              "total_shares": "118169.2415273",
+              "reserves": [
+                {
+                  "asset": "native",
+                  "amount": "408293.3716105"
+                },
+                {
+                  "asset": "XRP:GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+                  "amount": "59654.0267945"
+                }
+              ],
+              "last_modified_ledger": 66255489,
+              "last_modified_time": "2026-12-29T18:29:06Z"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://horizon.stellar.org/liquidity_pools?reserves=USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN,XRP:GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+      "date": "Tue, 29 Dec 2026 18:52:33 GMT",
+      "ledger": 66255769,
+      "data": {
+        "_links": {
+          "self": {
+            "href": "https://horizon.stellar.org/liquidity_pools?cursor=&limit=10&order=asc&reserves=USDC%3AGA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN%2CXRP%3AGBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"
+          },
+          "next": {
+            "href": "https://horizon.stellar.org/liquidity_pools?cursor=83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b&limit=10&order=asc&reserves=USDC%3AGA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN%2CXRP%3AGBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"
+          },
+          "prev": {
+            "href": "https://horizon.stellar.org/liquidity_pools?cursor=83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b&limit=10&order=desc&reserves=USDC%3AGA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN%2CXRP%3AGBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5"
+          }
+        },
+        "_embedded": {
+          "records": [
+            {
+              "_links": {
+                "self": {
+                  "href": "https://horizon.stellar.org/liquidity_pools/83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b"
+                },
+                "transactions": {
+                  "href": "https://horizon.stellar.org/liquidity_pools/83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b/transactions{?cursor,limit,order}",
+                  "templated": true
+                },
+                "operations": {
+                  "href": "https://horizon.stellar.org/liquidity_pools/83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b/operations{?cursor,limit,order}",
+                  "templated": true
+                }
+              },
+              "id": "83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b",
+              "paging_token": "83884111bf5152ce690c84db55714cbe943f21221863a0bd91b34679a28dcf0b",
+              "fee_bp": 30,
+              "type": "constant_product",
+              "total_trustlines": "24",
+              "total_shares": "303.0694484",
+              "reserves": [
+                {
+                  "asset": "USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+                  "amount": "391.9857955"
+                },
+                {
+                  "asset": "XRP:GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+                  "amount": "525.2258144"
+                }
+              ],
+              "last_modified_ledger": 66255405,
+              "last_modified_time": "2026-12-29T18:22:06Z"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

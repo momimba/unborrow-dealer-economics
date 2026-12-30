@@ -1,0 +1,2109 @@
+{
+  "window": "w09",
+  "started": "2026-12-30T07:28:00.241Z",
+  "ended": "2026-12-30T07:28:01.762Z",
+  "rpc": {
+    "net": {
+      "url": "https://rpc.mainnet.stellar.gateway.fm",
+      "started": "2026-12-30T07:28:00.249Z",
+      "ended": "2026-12-30T07:28:00.603Z",
+      "body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getNetwork",
+        "params": {}
+      },
+      "result": {
+        "passphrase": "Public Global Stellar Network ; September 2015",
+        "protocolVersion": 30
+      }
+    },
+    "entries": {
+      "url": "https://rpc.mainnet.stellar.gateway.fm",
+      "started": "2026-12-30T07:28:00.603Z",
+      "ended": "2026-12-30T07:28:00.834Z",
+      "body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getLedgerEntries",
+        "params": {
+          "keys": [
+            "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABQAAAAB",
+            "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAAA8AAAAHUmVzTGlzdAAAAAAB",
+            "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAJUmVzQ29uZmlnAAAAAAAAEgAAAAEltPzYWa7C+mNIQ4xImzw8EMmLbSG+T9PLMMtolT75dwAAAAE=",
+            "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAHUmVzRGF0YQAAAAASAAAAASW0/NhZrsL6Y0hDjEibPDwQyYttIb5P08swy2iVPvl3AAAAAQ==",
+            "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAJUmVzQ29uZmlnAAAAAAAAEgAAAAGt785ZruUpaPdgYdSUwlJbdWWfpClqZfSZ7ynlZHfklgAAAAE=",
+            "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAHUmVzRGF0YQAAAAASAAAAAa3vzlmu5Slo92Bh1JTCUlt1ZZ+kKWpl9JnvKeVkd+SWAAAAAQ==",
+            "AAAABgAAAAEltPzYWa7C+mNIQ4xImzw8EMmLbSG+T9PLMMtolT75dwAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAASAAAAAUCgZoRIQFBoYjBjLVlJnsrUMSE8yr/4GP3YCpENg1qIAAAAAQ==",
+            "AAAABgAAAAGt785ZruUpaPdgYdSUwlJbdWWfpClqZfSZ7ynlZHfklgAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAASAAAAAUCgZoRIQFBoYjBjLVlJnsrUMSE8yr/4GP3YCpENg1qIAAAAAQ=="
+          ]
+        }
+      },
+      "result": {
+        "entries": [
+          {
+            "key": "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABQAAAAB",
+            "xdr": "AAAABgAAAAAAAAABQKBmhEhAUGhiMGMtWUmeytQxITzKv/gY/dgKkQ2DWogAAAAUAAAAAQAAABMAAAAApB/FPWdTtsBOsVsCHFUFI2akyODiG8cnAPRhJk7BNQ4AAAABAAAABQAAAA8AAAAFQWRtaW4AAAAAAAASAAAAAc0CgdKF45ISoLr4JFmpylDcOPiJixoK0moZbSwuqugtAAAADwAAAAdCTE5EVGtuAAAAABIAAAAB9dY2s8jXzG7hE8SbmuCde2oc7rMwUvMBIanSieZmJ1MAAAAPAAAACEJhY2tzdG9wAAAAEgAAAAGlwGeuiz1VremaaFi29gsO5219sc8Xr1liFk33I2QKdwAAAA8AAAAGQ29uZmlnAAAAAAARAAAAAQAAAAUAAAAPAAAACmJzdG9wX3JhdGUAAAAAAAMAHoSAAAAADwAAAA1tYXhfcG9zaXRpb25zAAAAAAAAAwAAAAYAAAAPAAAADm1pbl9jb2xsYXRlcmFsAAAAAAAKAAAAAAAAAAAAAAAAAvrwgAAAAA8AAAAGb3JhY2xlAAAAAAASAAAAAas620KoPpWfkXQM/Yqcnsl6iV7wMmkzjKQfcCOQOLL3AAAADwAAAAZzdGF0dXMAAAAAAAMAAAAAAAAADwAAAAROYW1lAAAADgAAAApGaXhlZCB2Mi4xAAA=",
+            "lastModifiedLedgerSeq": 65408539,
+            "liveUntilLedgerSeq": 66789774,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAAA8AAAAHUmVzTGlzdAAAAAAB",
+            "xdr": "AAAABgAAAAAAAAABQKBmhEhAUGhiMGMtWUmeytQxITzKv/gY/dgKkQ2DWogAAAAPAAAAB1Jlc0xpc3QAAAAAAQAAABAAAAABAAAAAwAAABIAAAABJbT82FmuwvpjSEOMSJs8PBDJi20hvk/TyzDLaJU++XcAAAASAAAAAa3vzlmu5Slo92Bh1JTCUlt1ZZ+kKWpl9JnvKeVkd+SWAAAAEgAAAAHmp9nrdSMAakaap0g60RByR0Q8DYLmJ2PeZwhIxOl8kA==",
+            "lastModifiedLedgerSeq": 64698903,
+            "liveUntilLedgerSeq": 67054506,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAJUmVzQ29uZmlnAAAAAAAAEgAAAAEltPzYWa7C+mNIQ4xImzw8EMmLbSG+T9PLMMtolT75dwAAAAE=",
+            "xdr": "AAAABgAAAAAAAAABQKBmhEhAUGhiMGMtWUmeytQxITzKv/gY/dgKkQ2DWogAAAAQAAAAAQAAAAIAAAAPAAAACVJlc0NvbmZpZwAAAAAAABIAAAABJbT82FmuwvpjSEOMSJs8PBDJi20hvk/TyzDLaJU++XcAAAABAAAAEQAAAAEAAAANAAAADwAAAAhjX2ZhY3RvcgAAAAMAcnDgAAAADwAAAAhkZWNpbWFscwAAAAMAAAAHAAAADwAAAAdlbmFibGVkAAAAAAAAAAABAAAADwAAAAVpbmRleAAAAAAAAAMAAAAAAAAADwAAAAhsX2ZhY3RvcgAAAAMAcnDgAAAADwAAAAhtYXhfdXRpbAAAAAMAas/AAAAADwAAAAZyX2Jhc2UAAAAAAAMAAYagAAAADwAAAAVyX29uZQAAAAAAAAMABJPgAAAADwAAAAdyX3RocmVlAAAAAAMC+vCAAAAADwAAAAVyX3R3bwAAAAAAAAMALcbAAAAADwAAAApyZWFjdGl2aXR5AAAAAAADAAAAMgAAAA8AAAAKc3VwcGx5X2NhcAAAAAAACgAAAAAAAAAAAWNFeF2KAAAAAAAPAAAABHV0aWwAAAADAD0JAA==",
+            "lastModifiedLedgerSeq": 64698895,
+            "liveUntilLedgerSeq": 67052909,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAHUmVzRGF0YQAAAAASAAAAASW0/NhZrsL6Y0hDjEibPDwQyYttIb5P08swy2iVPvl3AAAAAQ==",
+            "xdr": "AAAABgAAAAAAAAABQKBmhEhAUGhiMGMtWUmeytQxITzKv/gY/dgKkQ2DWogAAAAQAAAAAQAAAAIAAAAPAAAAB1Jlc0RhdGEAAAAAEgAAAAEltPzYWa7C+mNIQ4xImzw8EMmLbSG+T9PLMMtolT75dwAAAAEAAAARAAAAAQAAAAcAAAAPAAAABmJfcmF0ZQAAAAAACgAAAAAAAAAAAAAA6Ns4IfQAAAAPAAAACGJfc3VwcGx5AAAACgAAAAAAAAAAABje/SSznb4AAAAPAAAAD2JhY2tzdG9wX2NyZWRpdAAAAAAKAAAAAAAAAAAAAAAAAANg7AAAAA8AAAAGZF9yYXRlAAAAAAAKAAAAAAAAAAAAAADo92PeZQAAAA8AAAAIZF9zdXBwbHkAAAAKAAAAAAAAAAAAAAYJ4cgiWAAAAA8AAAAGaXJfbW9kAAAAAAAKAAAAAAAAAAAAAAAAAA9CQAAAAA8AAAAJbGFzdF90aW1lAAAAAAAABQAAAABrNJNc",
+            "lastModifiedLedgerSeq": 66264382,
+            "liveUntilLedgerSeq": 67052909,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAJUmVzQ29uZmlnAAAAAAAAEgAAAAGt785ZruUpaPdgYdSUwlJbdWWfpClqZfSZ7ynlZHfklgAAAAE=",
+            "xdr": "AAAABgAAAAAAAAABQKBmhEhAUGhiMGMtWUmeytQxITzKv/gY/dgKkQ2DWogAAAAQAAAAAQAAAAIAAAAPAAAACVJlc0NvbmZpZwAAAAAAABIAAAABre/OWa7lKWj3YGHUlMJSW3Vln6QpamX0me8p5WR35JYAAAABAAAAEQAAAAEAAAANAAAADwAAAAhjX2ZhY3RvcgAAAAMAkPVgAAAADwAAAAhkZWNpbWFscwAAAAMAAAAHAAAADwAAAAdlbmFibGVkAAAAAAAAAAABAAAADwAAAAVpbmRleAAAAAAAAAMAAAABAAAADwAAAAhsX2ZhY3RvcgAAAAMAkPVgAAAADwAAAAhtYXhfdXRpbAAAAAMAiVRAAAAADwAAAAZyX2Jhc2UAAAAAAAMABJPgAAAADwAAAAVyX29uZQAAAAAAAAMABhqAAAAADwAAAAdyX3RocmVlAAAAAAMC+vCAAAAADwAAAAVyX3R3bwAAAAAAAAMAEk+AAAAADwAAAApyZWFjdGl2aXR5AAAAAAADAAAAFAAAAA8AAAAKc3VwcGx5X2NhcAAAAAAACgAAAAAAAAAAACOG8m/BAAAAAAAPAAAABHV0aWwAAAADAHoSAA==",
+            "lastModifiedLedgerSeq": 64698899,
+            "liveUntilLedgerSeq": 67049103,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAABAAAAABAAAAAgAAAA8AAAAHUmVzRGF0YQAAAAASAAAAAa3vzlmu5Slo92Bh1JTCUlt1ZZ+kKWpl9JnvKeVkd+SWAAAAAQ==",
+            "xdr": "AAAABgAAAAAAAAABQKBmhEhAUGhiMGMtWUmeytQxITzKv/gY/dgKkQ2DWogAAAAQAAAAAQAAAAIAAAAPAAAAB1Jlc0RhdGEAAAAAEgAAAAGt785ZruUpaPdgYdSUwlJbdWWfpClqZfSZ7ynlZHfklgAAAAEAAAARAAAAAQAAAAcAAAAPAAAABmJfcmF0ZQAAAAAACgAAAAAAAAAAAAAA7MNe8j4AAAAPAAAACGJfc3VwcGx5AAAACgAAAAAAAAAAAAD9lSth7T0AAAAPAAAAD2JhY2tzdG9wX2NyZWRpdAAAAAAKAAAAAAAAAAAAAAAAUxtQhgAAAA8AAAAGZF9yYXRlAAAAAAAKAAAAAAAAAAAAAADuOuUrzgAAAA8AAAAIZF9zdXBwbHkAAAAKAAAAAAAAAAAAANOjXPYtYAAAAA8AAAAGaXJfbW9kAAAAAAAKAAAAAAAAAAAAAAAAAGkgmAAAAA8AAAAJbGFzdF90aW1lAAAAAAAABQAAAABrNLIg",
+            "lastModifiedLedgerSeq": 66264815,
+            "liveUntilLedgerSeq": 67049103,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAEltPzYWa7C+mNIQ4xImzw8EMmLbSG+T9PLMMtolT75dwAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAASAAAAAUCgZoRIQFBoYjBjLVlJnsrUMSE8yr/4GP3YCpENg1qIAAAAAQ==",
+            "xdr": "AAAABgAAAAAAAAABJbT82FmuwvpjSEOMSJs8PBDJi20hvk/TyzDLaJU++XcAAAAQAAAAAQAAAAIAAAAPAAAAB0JhbGFuY2UAAAAAEgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAAAEAAAARAAAAAQAAAAMAAAAPAAAABmFtb3VudAAAAAAACgAAAAAAAAAAABjZpiW1S4YAAAAPAAAACmF1dGhvcml6ZWQAAAAAAAAAAAABAAAADwAAAAhjbGF3YmFjawAAAAAAAAAA",
+            "lastModifiedLedgerSeq": 66264382,
+            "liveUntilLedgerSeq": 66866565,
+            "extXdr": "AAAAAA=="
+          },
+          {
+            "key": "AAAABgAAAAGt785ZruUpaPdgYdSUwlJbdWWfpClqZfSZ7ynlZHfklgAAABAAAAABAAAAAgAAAA8AAAAHQmFsYW5jZQAAAAASAAAAAUCgZoRIQFBoYjBjLVlJnsrUMSE8yr/4GP3YCpENg1qIAAAAAQ==",
+            "xdr": "AAAABgAAAAAAAAABre/OWa7lKWj3YGHUlMJSW3Vln6QpamX0me8p5WR35JYAAAAQAAAAAQAAAAIAAAAPAAAAB0JhbGFuY2UAAAAAEgAAAAFAoGaESEBQaGIwYy1ZSZ7K1DEhPMq/+Bj92AqRDYNaiAAAAAEAAAARAAAAAQAAAAMAAAAPAAAABmFtb3VudAAAAAAACgAAAAAAAAAAAAApUiZzuUoAAAAPAAAACmF1dGhvcml6ZWQAAAAAAAAAAAABAAAADwAAAAhjbGF3YmFjawAAAAAAAAAA",
+            "lastModifiedLedgerSeq": 66264815,
+            "liveUntilLedgerSeq": 66866568,
+            "extXdr": "AAAAAA=="
+          }
+        ],
+        "latestLedger": 66264833
+      }
+    },
+    "stats": {
+      "url": "https://rpc.mainnet.stellar.gateway.fm",
+      "started": "2026-12-30T07:28:00.603Z",
+      "ended": "2026-12-30T07:28:00.915Z",
+      "body": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getFeeStats",
+        "params": {}
+      },
+      "result": {
+        "sorobanInclusionFee": {
+          "max": "200",
+          "min": "100",
+          "mode": "200",
+          "p10": "200",
+          "p20": "200",
+          "p30": "200",
+          "p40": "200",
+          "p50": "200",
+          "p60": "200",
+          "p70": "200",
+          "p80": "200",
+          "p90": "200",
+          "p95": "200",
+          "p99": "200",
+          "transactionCount": "2800",
+          "ledgerCount": 50
+        },
+        "inclusionFee": {
+          "max": "200",
+          "min": "100",
+          "mode": "100",
+          "p10": "100",
+          "p20": "100",
+          "p30": "100",
+          "p40": "100",
+          "p50": "100",
+          "p60": "100",
+          "p70": "100",
+          "p80": "100",
+          "p90": "100",
+          "p95": "100",
+          "p99": "200",
+          "transactionCount": "1605",
+          "ledgerCount": 10
+        },
+        "latestLedger": 66264833
+      }
+    },
+    "decoded": {
+      "pool": "CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO",
+      "ledger": 66264833,
+      "wasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e",
+      "config": {
+        "bstop_rate": 2000000,
+        "max_positions": 6,
+        "min_collateral": "50000000",
+        "oracle": "CCVTVW2CVA7JLH4ROQGP3CU4T3EXVCK66AZGSM4MUQPXAI4QHCZPOATS",
+        "status": 0
+      },
+      "X": {
+        "asset": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+        "config": {
+          "c_factor": 7500000,
+          "decimals": 7,
+          "enabled": true,
+          "index": 0,
+          "l_factor": 7500000,
+          "max_util": 7000000,
+          "r_base": 100000,
+          "r_one": 300000,
+          "r_three": 50000000,
+          "r_two": 3000000,
+          "reactivity": 50,
+          "supply_cap": "100000000000000000",
+          "util": 4000000
+        },
+        "data": {
+          "b_rate": "1000110301684",
+          "b_supply": "7000578264899006",
+          "backstop_credit": "221420",
+          "d_rate": "1000582930021",
+          "d_supply": "6639512461912",
+          "ir_mod": "1000000",
+          "last_time": "1798607708"
+        },
+        "cash": "6994707061492614"
+      },
+      "U": {
+        "asset": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+        "config": {
+          "c_factor": 9500000,
+          "decimals": 7,
+          "enabled": true,
+          "index": 1,
+          "l_factor": 9500000,
+          "max_util": 9000000,
+          "r_base": 300000,
+          "r_one": 400000,
+          "r_three": 50000000,
+          "r_two": 1200000,
+          "reactivity": 20,
+          "supply_cap": "10000000000000000",
+          "util": 8000000
+        },
+        "data": {
+          "b_rate": "1016890061374",
+          "b_supply": "278817119792445",
+          "backstop_credit": "1394299014",
+          "d_rate": "1023190313934",
+          "d_supply": "232698592767328",
+          "ir_mod": "6889624",
+          "last_time": "1798615584"
+        },
+        "cash": "45432809175370"
+      },
+      "fee_ledger": 66264833,
+      "fee_stroops": "100"
+    }
+  },
+  "fees": {
+    "url": "https://horizon.stellar.org/fee_stats",
+    "started": "2026-12-30T07:28:00.919Z",
+    "ended": "2026-12-30T07:28:01.658Z",
+    "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+    "ledger": 66264833,
+    "data": {
+      "last_ledger": "66264833",
+      "last_ledger_base_fee": "100",
+      "ledger_capacity_usage": "0.4",
+      "fee_charged": {
+        "max": "172940",
+        "min": "100",
+        "mode": "100",
+        "p10": "100",
+        "p20": "100",
+        "p30": "100",
+        "p40": "100",
+        "p50": "100",
+        "p60": "100",
+        "p70": "5056",
+        "p80": "5056",
+        "p90": "5056",
+        "p95": "7449",
+        "p99": "172924"
+      },
+      "max_fee": {
+        "max": "10000000",
+        "min": "100",
+        "mode": "75495",
+        "p10": "200",
+        "p20": "248",
+        "p30": "994",
+        "p40": "4201",
+        "p50": "15082",
+        "p60": "23208",
+        "p70": "75495",
+        "p80": "75495",
+        "p90": "187513",
+        "p95": "500000",
+        "p99": "10000000"
+      }
+    }
+  },
+  "header": {
+    "url": "https://horizon.stellar.org/ledgers/66264833",
+    "started": "2026-12-30T07:28:00.920Z",
+    "ended": "2026-12-30T07:28:01.651Z",
+    "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+    "ledger": 66264833,
+    "data": {
+      "_links": {
+        "self": {
+          "href": "https://horizon.stellar.org/ledgers/66264833"
+        },
+        "transactions": {
+          "href": "https://horizon.stellar.org/ledgers/66264833/transactions{?cursor,limit,order}",
+          "templated": true
+        },
+        "operations": {
+          "href": "https://horizon.stellar.org/ledgers/66264833/operations{?cursor,limit,order}",
+          "templated": true
+        },
+        "payments": {
+          "href": "https://horizon.stellar.org/ledgers/66264833/payments{?cursor,limit,order}",
+          "templated": true
+        },
+        "effects": {
+          "href": "https://horizon.stellar.org/ledgers/66264833/effects{?cursor,limit,order}",
+          "templated": true
+        }
+      },
+      "id": "3d55a9b7af84bfa306ec3c00c065b78e50101de1590c7f09cb5004809e4e43df",
+      "paging_token": "284605290609901568",
+      "hash": "3d55a9b7af84bfa306ec3c00c065b78e50101de1590c7f09cb5004809e4e43df",
+      "prev_hash": "a03bd9cf22d495c2fdbcaef3b8c1562d02df946b189f6d577a8f712a0a2df0c2",
+      "sequence": 66264833,
+      "successful_transaction_count": 119,
+      "failed_transaction_count": 22,
+      "operation_count": 220,
+      "tx_set_operation_count": 257,
+      "closed_at": "2026-12-30T07:27:54Z",
+      "total_coins": "105443902087.3472865",
+      "fee_pool": "11356379.6391919",
+      "base_fee_in_stroops": 100,
+      "base_reserve_in_stroops": 5000000,
+      "max_tx_set_size": 1000,
+      "protocol_version": 30,
+      "header_xdr": "AAAAHqA72c8i1JXC/byu87jBVi0C35RrGJ9tV3qPcSoKLfDCew5GUNcKnN/UU9UyiLWyH0X2S9CSznwDWC0gccXKvYIAAAAAazSyegAAAAAAAAADAAABosXZMFkAAAAAAsUlnka7dHFfp69mUW6kEQ18IpsXLwcYk6yphpesUysAAABAnI2PnapamvpufQ8OysVFnzJP8/+x47xpajG+PrubbcRauZ0K6X04MV7EQ3PDn1ILFpAEUlZXsCJhxGZ+CsS6Da5q5W4LU6JyC2rRDlW8fpGR3w3j6pQamQtzuVHKgm0pea1cPxszi8Q5oOz5b/HFbEwjmzgxMAaXFeco7LcQRzkD8x8BDqIes+x5W2EAAGdJIb5H7wAAARYAAAAAb5vf9AAAAGQATEtAAAAD6NeZVK9gHiRSKaJF7Gntzj+0rFxHMnMTJRghEMN/BcLAkHEhBO3uUjhiN+oiM4lmvT23zX16P39HcBU8mbzw3PuWXq2GuifRL9Wr1p7slnAr7bzExetyQtPeNUKjnm2fMuU9Weezzik1xYPE6NaV5uAV4r08nWO8L4YlWmjE1u7cAAAAAA=="
+    }
+  },
+  "book0": {
+    "url": "https://horizon.stellar.org/order_book?selling_asset_type=native&buying_asset_type=credit_alphanum4&buying_asset_code=USDC&buying_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&limit=100",
+    "started": "2026-12-30T07:28:00.920Z",
+    "ended": "2026-12-30T07:28:01.676Z",
+    "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+    "ledger": 66264833,
+    "data": {
+      "bids": [
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 18328923
+          },
+          "price": "0.1091172",
+          "amount": "1.3533022"
+        },
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 18328943
+          },
+          "price": "0.1091170",
+          "amount": "1.0781103"
+        },
+        {
+          "price_r": {
+            "n": 250000,
+            "d": 2291347
+          },
+          "price": "0.1091061",
+          "amount": "4.9908016"
+        },
+        {
+          "price_r": {
+            "n": 110467290,
+            "d": 1012768141
+          },
+          "price": "0.1090746",
+          "amount": "0.0009580"
+        },
+        {
+          "price_r": {
+            "n": 545373,
+            "d": 5000000
+          },
+          "price": "0.1090746",
+          "amount": "108.9655254"
+        },
+        {
+          "price_r": {
+            "n": 545267,
+            "d": 5000000
+          },
+          "price": "0.1090534",
+          "amount": "24.0000000"
+        },
+        {
+          "price_r": {
+            "n": 58374229,
+            "d": 535315462
+          },
+          "price": "0.1090464",
+          "amount": "4995.0000000"
+        },
+        {
+          "price_r": {
+            "n": 54521,
+            "d": 500000
+          },
+          "price": "0.1090420",
+          "amount": "209.3606400"
+        },
+        {
+          "price_r": {
+            "n": 1090357,
+            "d": 10000000
+          },
+          "price": "0.1090357",
+          "amount": "59.1655514"
+        },
+        {
+          "price_r": {
+            "n": 5451,
+            "d": 50000
+          },
+          "price": "0.1090200",
+          "amount": "33.6862624"
+        },
+        {
+          "price_r": {
+            "n": 272487,
+            "d": 2500000
+          },
+          "price": "0.1089948",
+          "amount": "544.9739999"
+        },
+        {
+          "price_r": {
+            "n": 272459,
+            "d": 2500000
+          },
+          "price": "0.1089836",
+          "amount": "1.8527212"
+        },
+        {
+          "price_r": {
+            "n": 1089703,
+            "d": 10000000
+          },
+          "price": "0.1089703",
+          "amount": "2.7242575"
+        },
+        {
+          "price_r": {
+            "n": 10892661,
+            "d": 100000000
+          },
+          "price": "0.1089266",
+          "amount": "914.9835240"
+        },
+        {
+          "price_r": {
+            "n": 544633,
+            "d": 5000000
+          },
+          "price": "0.1089266",
+          "amount": "88.7483271"
+        },
+        {
+          "price_r": {
+            "n": 10890301,
+            "d": 100000000
+          },
+          "price": "0.1089030",
+          "amount": "130.6836120"
+        },
+        {
+          "price_r": {
+            "n": 108903,
+            "d": 1000000
+          },
+          "price": "0.1089030",
+          "amount": "408.9309238"
+        },
+        {
+          "price_r": {
+            "n": 1000000,
+            "d": 9187679
+          },
+          "price": "0.1088414",
+          "amount": "97.1174433"
+        },
+        {
+          "price_r": {
+            "n": 544087,
+            "d": 5000000
+          },
+          "price": "0.1088174",
+          "amount": "133.1224907"
+        },
+        {
+          "price_r": {
+            "n": 217533,
+            "d": 2000000
+          },
+          "price": "0.1087665",
+          "amount": "217.6417664"
+        },
+        {
+          "price_r": {
+            "n": 100000,
+            "d": 919789
+          },
+          "price": "0.1087206",
+          "amount": "40.0000000"
+        },
+        {
+          "price_r": {
+            "n": 1087199,
+            "d": 10000000
+          },
+          "price": "0.1087199",
+          "amount": "0.1087198"
+        },
+        {
+          "price_r": {
+            "n": 543541,
+            "d": 5000000
+          },
+          "price": "0.1087082",
+          "amount": "199.6837361"
+        },
+        {
+          "price_r": {
+            "n": 5,
+            "d": 46
+          },
+          "price": "0.1086957",
+          "amount": "3.4200000"
+        },
+        {
+          "price_r": {
+            "n": 71519922,
+            "d": 658503473
+          },
+          "price": "0.1086098",
+          "amount": "54725.0000000"
+        },
+        {
+          "price_r": {
+            "n": 542723,
+            "d": 5000000
+          },
+          "price": "0.1085446",
+          "amount": "0.0868531"
+        },
+        {
+          "price_r": {
+            "n": 271291,
+            "d": 2500000
+          },
+          "price": "0.1085164",
+          "amount": "0.1085163"
+        },
+        {
+          "price_r": {
+            "n": 1084227,
+            "d": 10000000
+          },
+          "price": "0.1084227",
+          "amount": "2.7105675"
+        },
+        {
+          "price_r": {
+            "n": 541987,
+            "d": 5000000
+          },
+          "price": "0.1083974",
+          "amount": "0.1149703"
+        },
+        {
+          "price_r": {
+            "n": 108313,
+            "d": 1000000
+          },
+          "price": "0.1083130",
+          "amount": "13163.3514597"
+        },
+        {
+          "price_r": {
+            "n": 108261,
+            "d": 1000000
+          },
+          "price": "0.1082610",
+          "amount": "54.1305000"
+        },
+        {
+          "price_r": {
+            "n": 21631,
+            "d": 200000
+          },
+          "price": "0.1081550",
+          "amount": "14846.6953404"
+        },
+        {
+          "price_r": {
+            "n": 67557,
+            "d": 625000
+          },
+          "price": "0.1080912",
+          "amount": "0.1080912"
+        },
+        {
+          "price_r": {
+            "n": 540001,
+            "d": 5000000
+          },
+          "price": "0.1080002",
+          "amount": "66.6372034"
+        },
+        {
+          "price_r": {
+            "n": 625000,
+            "d": 5787037
+          },
+          "price": "0.1080000",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 27,
+            "d": 250
+          },
+          "price": "0.1080000",
+          "amount": "811.7843056"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 92639849
+          },
+          "price": "0.1079449",
+          "amount": "21.9207386"
+        },
+        {
+          "price_r": {
+            "n": 1078751,
+            "d": 10000000
+          },
+          "price": "0.1078751",
+          "amount": "2.6968775"
+        },
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 18578727
+          },
+          "price": "0.1076500",
+          "amount": "97.0821478"
+        },
+        {
+          "price_r": {
+            "n": 2153,
+            "d": 20000
+          },
+          "price": "0.1076500",
+          "amount": "21.5820285"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 92893637
+          },
+          "price": "0.1076500",
+          "amount": "109.2300000"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 92902847
+          },
+          "price": "0.1076393",
+          "amount": "10.8955535"
+        },
+        {
+          "price_r": {
+            "n": 10,
+            "d": 93
+          },
+          "price": "0.1075269",
+          "amount": "3.4000000"
+        },
+        {
+          "price_r": {
+            "n": 43,
+            "d": 400
+          },
+          "price": "0.1075000",
+          "amount": "200.0000000"
+        },
+        {
+          "price_r": {
+            "n": 31250,
+            "d": 290867
+          },
+          "price": "0.1074374",
+          "amount": "21.4874839"
+        },
+        {
+          "price_r": {
+            "n": 100,
+            "d": 933
+          },
+          "price": "0.1071811",
+          "amount": "548.0000000"
+        },
+        {
+          "price_r": {
+            "n": 535001,
+            "d": 5000000
+          },
+          "price": "0.1070002",
+          "amount": "65.3781922"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 93457863
+          },
+          "price": "0.1070001",
+          "amount": "100.0000000"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 93457943
+          },
+          "price": "0.1070000",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 107,
+            "d": 1000
+          },
+          "price": "0.1070000",
+          "amount": "41.1418000"
+        },
+        {
+          "price_r": {
+            "n": 1000000,
+            "d": 9354537
+          },
+          "price": "0.1069000",
+          "amount": "3.7318000"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 46777673
+          },
+          "price": "0.1068886",
+          "amount": "4.5513166"
+        },
+        {
+          "price_r": {
+            "n": 2500000,
+            "d": 23435303
+          },
+          "price": "0.1066767",
+          "amount": "1.5143136"
+        },
+        {
+          "price_r": {
+            "n": 15833044,
+            "d": 148673189
+          },
+          "price": "0.1064956",
+          "amount": "2.8116133"
+        },
+        {
+          "price_r": {
+            "n": 1061777,
+            "d": 10000000
+          },
+          "price": "0.1061777",
+          "amount": "16569.4513337"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 94339443
+          },
+          "price": "0.1060002",
+          "amount": "121.2865825"
+        },
+        {
+          "price_r": {
+            "n": 530001,
+            "d": 5000000
+          },
+          "price": "0.1060002",
+          "amount": "63.6011800"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 47169811
+          },
+          "price": "0.1060000",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 53,
+            "d": 500
+          },
+          "price": "0.1060000",
+          "amount": "100.0000000"
+        },
+        {
+          "price_r": {
+            "n": 1057783,
+            "d": 10000000
+          },
+          "price": "0.1057783",
+          "amount": "13.2989360"
+        },
+        {
+          "price_r": {
+            "n": 211111,
+            "d": 2000000
+          },
+          "price": "0.1055555",
+          "amount": "100.0000000"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 47497363
+          },
+          "price": "0.1052690",
+          "amount": "269.2162984"
+        },
+        {
+          "price_r": {
+            "n": 105269,
+            "d": 1000000
+          },
+          "price": "0.1052690",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 21053,
+            "d": 200000
+          },
+          "price": "0.1052650",
+          "amount": "10.0000000"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 47499169
+          },
+          "price": "0.1052650",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 2,
+            "d": 19
+          },
+          "price": "0.1052632",
+          "amount": "10.0000000"
+        },
+        {
+          "price_r": {
+            "n": 262991,
+            "d": 2500000
+          },
+          "price": "0.1051964",
+          "amount": "95.8809600"
+        },
+        {
+          "price_r": {
+            "n": 1051,
+            "d": 10000
+          },
+          "price": "0.1051000",
+          "amount": "25.0000000"
+        },
+        {
+          "price_r": {
+            "n": 525001,
+            "d": 5000000
+          },
+          "price": "0.1050002",
+          "amount": "63.0011700"
+        },
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 19047619
+          },
+          "price": "0.1050000",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 21,
+            "d": 200
+          },
+          "price": "0.1050000",
+          "amount": "71.5000000"
+        },
+        {
+          "price_r": {
+            "n": 156250,
+            "d": 1490909
+          },
+          "price": "0.1048018",
+          "amount": "37.6012310"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 95745087
+          },
+          "price": "0.1044440",
+          "amount": "171.1925119"
+        },
+        {
+          "price_r": {
+            "n": 26111,
+            "d": 250000
+          },
+          "price": "0.1044440",
+          "amount": "33.0000000"
+        },
+        {
+          "price_r": {
+            "n": 104439,
+            "d": 1000000
+          },
+          "price": "0.1044390",
+          "amount": "33.0000000"
+        },
+        {
+          "price_r": {
+            "n": 521,
+            "d": 5000
+          },
+          "price": "0.1042000",
+          "amount": "15.0000000"
+        },
+        {
+          "price_r": {
+            "n": 520001,
+            "d": 5000000
+          },
+          "price": "0.1040002",
+          "amount": "64.1691634"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 48076923
+          },
+          "price": "0.1040000",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 250000,
+            "d": 2406623
+          },
+          "price": "0.1038800",
+          "amount": "38.9401555"
+        },
+        {
+          "price_r": {
+            "n": 2597,
+            "d": 25000
+          },
+          "price": "0.1038800",
+          "amount": "21.5820285"
+        },
+        {
+          "price_r": {
+            "n": 519,
+            "d": 5000
+          },
+          "price": "0.1038000",
+          "amount": "187.0000000"
+        },
+        {
+          "price_r": {
+            "n": 207,
+            "d": 2000
+          },
+          "price": "0.1035000",
+          "amount": "11.0000000"
+        },
+        {
+          "price_r": {
+            "n": 200000,
+            "d": 1941201
+          },
+          "price": "0.1030290",
+          "amount": "156.9687947"
+        },
+        {
+          "price_r": {
+            "n": 103029,
+            "d": 1000000
+          },
+          "price": "0.1030290",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 515001,
+            "d": 5000000
+          },
+          "price": "0.1030002",
+          "amount": "66.9511600"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 97087371
+          },
+          "price": "0.1030000",
+          "amount": "5.0000000"
+        },
+        {
+          "price_r": {
+            "n": 103,
+            "d": 1000
+          },
+          "price": "0.1030000",
+          "amount": "44.2900000"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 48780487
+          },
+          "price": "0.1025000",
+          "amount": "434.6522071"
+        },
+        {
+          "price_r": {
+            "n": 41,
+            "d": 400
+          },
+          "price": "0.1025000",
+          "amount": "36.1250000"
+        },
+        {
+          "price_r": {
+            "n": 511111,
+            "d": 5000000
+          },
+          "price": "0.1022222",
+          "amount": "100.0000000"
+        },
+        {
+          "price_r": {
+            "n": 510001,
+            "d": 5000000
+          },
+          "price": "0.1020002",
+          "amount": "66.3011500"
+        },
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 19607843
+          },
+          "price": "0.1020000",
+          "amount": "7.5000000"
+        },
+        {
+          "price_r": {
+            "n": 51,
+            "d": 500
+          },
+          "price": "0.1020000",
+          "amount": "61.2000000"
+        },
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 19614189
+          },
+          "price": "0.1019670",
+          "amount": "0.7735097"
+        },
+        {
+          "price_r": {
+            "n": 1250000,
+            "d": 12274563
+          },
+          "price": "0.1018366",
+          "amount": "53.2817234"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 98810947
+          },
+          "price": "0.1012034",
+          "amount": "1005.9224427"
+        },
+        {
+          "price_r": {
+            "n": 2500000,
+            "d": 24702737
+          },
+          "price": "0.1012034",
+          "amount": "400.0000000"
+        },
+        {
+          "price_r": {
+            "n": 253,
+            "d": 2500
+          },
+          "price": "0.1012000",
+          "amount": "2.1090035"
+        },
+        {
+          "price_r": {
+            "n": 505001,
+            "d": 5000000
+          },
+          "price": "0.1010002",
+          "amount": "65.6511400"
+        },
+        {
+          "price_r": {
+            "n": 100000,
+            "d": 990099
+          },
+          "price": "0.1010000",
+          "amount": "7.5000000"
+        }
+      ],
+      "asks": [
+        {
+          "price_r": {
+            "n": 545957,
+            "d": 5000000
+          },
+          "price": "0.1091914",
+          "amount": "219.7975290"
+        },
+        {
+          "price_r": {
+            "n": 218479,
+            "d": 2000000
+          },
+          "price": "0.1092395",
+          "amount": "1499.0000000"
+        },
+        {
+          "price_r": {
+            "n": 546229,
+            "d": 5000000
+          },
+          "price": "0.1092458",
+          "amount": "23.3221918"
+        },
+        {
+          "price_r": {
+            "n": 114578813,
+            "d": 1048635026
+          },
+          "price": "0.1092647",
+          "amount": "45806.1849971"
+        },
+        {
+          "price_r": {
+            "n": 1092891,
+            "d": 10000000
+          },
+          "price": "0.1092891",
+          "amount": "20.0000000"
+        },
+        {
+          "price_r": {
+            "n": 546489,
+            "d": 5000000
+          },
+          "price": "0.1092978",
+          "amount": "80.5770007"
+        },
+        {
+          "price_r": {
+            "n": 109301,
+            "d": 1000000
+          },
+          "price": "0.1093010",
+          "amount": "1980.0000000"
+        },
+        {
+          "price_r": {
+            "n": 546597,
+            "d": 5000000
+          },
+          "price": "0.1093194",
+          "amount": "5000.0000000"
+        },
+        {
+          "price_r": {
+            "n": 2733787,
+            "d": 25000000
+          },
+          "price": "0.1093515",
+          "amount": "12512.9365401"
+        },
+        {
+          "price_r": {
+            "n": 109407,
+            "d": 1000000
+          },
+          "price": "0.1094070",
+          "amount": "120.8655023"
+        },
+        {
+          "price_r": {
+            "n": 43773,
+            "d": 400000
+          },
+          "price": "0.1094325",
+          "amount": "895.2906724"
+        },
+        {
+          "price_r": {
+            "n": 547581,
+            "d": 5000000
+          },
+          "price": "0.1095162",
+          "amount": "181.2982527"
+        },
+        {
+          "price_r": {
+            "n": 547733,
+            "d": 5000000
+          },
+          "price": "0.1095466",
+          "amount": "912.9150672"
+        },
+        {
+          "price_r": {
+            "n": 1095479,
+            "d": 10000000
+          },
+          "price": "0.1095479",
+          "amount": "5000.0000000"
+        },
+        {
+          "price_r": {
+            "n": 547969,
+            "d": 5000000
+          },
+          "price": "0.1095938",
+          "amount": "364.9839991"
+        },
+        {
+          "price_r": {
+            "n": 1096253,
+            "d": 10000000
+          },
+          "price": "0.1096253",
+          "amount": "271.9473799"
+        },
+        {
+          "price_r": {
+            "n": 220785152,
+            "d": 2012602093
+          },
+          "price": "0.1097013",
+          "amount": "503868.0349772"
+        },
+        {
+          "price_r": {
+            "n": 54997,
+            "d": 500000
+          },
+          "price": "0.1099940",
+          "amount": "3718.9826673"
+        },
+        {
+          "price_r": {
+            "n": 550001,
+            "d": 5000000
+          },
+          "price": "0.1100002",
+          "amount": "798.0100000"
+        },
+        {
+          "price_r": {
+            "n": 220131,
+            "d": 2000000
+          },
+          "price": "0.1100655",
+          "amount": "25.0000000"
+        },
+        {
+          "price_r": {
+            "n": 137719,
+            "d": 1250000
+          },
+          "price": "0.1101752",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 22061,
+            "d": 200000
+          },
+          "price": "0.1103050",
+          "amount": "165599.3299996"
+        },
+        {
+          "price_r": {
+            "n": 110491,
+            "d": 1000000
+          },
+          "price": "0.1104910",
+          "amount": "52727.6100000"
+        },
+        {
+          "price_r": {
+            "n": 6909,
+            "d": 62500
+          },
+          "price": "0.1105440",
+          "amount": "3696.8160272"
+        },
+        {
+          "price_r": {
+            "n": 1106131,
+            "d": 10000000
+          },
+          "price": "0.1106131",
+          "amount": "25.0000000"
+        },
+        {
+          "price_r": {
+            "n": 554087,
+            "d": 5000000
+          },
+          "price": "0.1108174",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 554431,
+            "d": 5000000
+          },
+          "price": "0.1108862",
+          "amount": "41.0199998"
+        },
+        {
+          "price_r": {
+            "n": 555001,
+            "d": 5000000
+          },
+          "price": "0.1110002",
+          "amount": "795.0100000"
+        },
+        {
+          "price_r": {
+            "n": 111097,
+            "d": 1000000
+          },
+          "price": "0.1110970",
+          "amount": "3674.7778887"
+        },
+        {
+          "price_r": {
+            "n": 1111111,
+            "d": 10000000
+          },
+          "price": "0.1111111",
+          "amount": "30.7799995"
+        },
+        {
+          "price_r": {
+            "n": 1111607,
+            "d": 10000000
+          },
+          "price": "0.1111607",
+          "amount": "25.0000000"
+        },
+        {
+          "price_r": {
+            "n": 222813,
+            "d": 2000000
+          },
+          "price": "0.1114065",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 27913,
+            "d": 250000
+          },
+          "price": "0.1116520",
+          "amount": "3656.5112950"
+        },
+        {
+          "price_r": {
+            "n": 559263,
+            "d": 5000000
+          },
+          "price": "0.1118526",
+          "amount": "26584.4178661"
+        },
+        {
+          "price_r": {
+            "n": 2000000,
+            "d": 17857111
+          },
+          "price": "0.1120002",
+          "amount": "109.3894728"
+        },
+        {
+          "price_r": {
+            "n": 560001,
+            "d": 5000000
+          },
+          "price": "0.1120002",
+          "amount": "825.0100000"
+        },
+        {
+          "price_r": {
+            "n": 1120899,
+            "d": 10000000
+          },
+          "price": "0.1120899",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 89117823
+          },
+          "price": "0.1122110",
+          "amount": "532.7804496"
+        },
+        {
+          "price_r": {
+            "n": 112211,
+            "d": 1000000
+          },
+          "price": "0.1122110",
+          "amount": "3638.2957028"
+        },
+        {
+          "price_r": {
+            "n": 280899,
+            "d": 2500000
+          },
+          "price": "0.1123596",
+          "amount": "30.2599992"
+        },
+        {
+          "price_r": {
+            "n": 1125359,
+            "d": 10000000
+          },
+          "price": "0.1125359",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 44337247
+          },
+          "price": "0.1127720",
+          "amount": "677.8841813"
+        },
+        {
+          "price_r": {
+            "n": 28193,
+            "d": 250000
+          },
+          "price": "0.1127720",
+          "amount": "3620.1964947"
+        },
+        {
+          "price_r": {
+            "n": 1250000,
+            "d": 11061947
+          },
+          "price": "0.1130000",
+          "amount": "217.4470621"
+        },
+        {
+          "price_r": {
+            "n": 113,
+            "d": 1000
+          },
+          "price": "0.1130000",
+          "amount": "100.0000000"
+        },
+        {
+          "price_r": {
+            "n": 565001,
+            "d": 5000000
+          },
+          "price": "0.1130002",
+          "amount": "825.0100000"
+        },
+        {
+          "price_r": {
+            "n": 565367,
+            "d": 5000000
+          },
+          "price": "0.1130734",
+          "amount": "125.7245374"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 88233219
+          },
+          "price": "0.1133360",
+          "amount": "860.3444622"
+        },
+        {
+          "price_r": {
+            "n": 14167,
+            "d": 125000
+          },
+          "price": "0.1133360",
+          "amount": "3602.1811173"
+        },
+        {
+          "price_r": {
+            "n": 2500000,
+            "d": 21999993
+          },
+          "price": "0.1136364",
+          "amount": "8.0183885"
+        },
+        {
+          "price_r": {
+            "n": 284091,
+            "d": 2500000
+          },
+          "price": "0.1136364",
+          "amount": "29.6559994"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 87794771
+          },
+          "price": "0.1139020",
+          "amount": "1337.0008841"
+        },
+        {
+          "price_r": {
+            "n": 56951,
+            "d": 500000
+          },
+          "price": "0.1139020",
+          "amount": "3584.2812164"
+        },
+        {
+          "price_r": {
+            "n": 570001,
+            "d": 5000000
+          },
+          "price": "0.1140002",
+          "amount": "825.0100000"
+        },
+        {
+          "price_r": {
+            "n": 571,
+            "d": 5000
+          },
+          "price": "0.1142000",
+          "amount": "1465260.0000000"
+        },
+        {
+          "price_r": {
+            "n": 1000000,
+            "d": 8737753
+          },
+          "price": "0.1144459",
+          "amount": "1345.4030362"
+        },
+        {
+          "price_r": {
+            "n": 14309,
+            "d": 125000
+          },
+          "price": "0.1144720",
+          "amount": "3566.4337052"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 87000023
+          },
+          "price": "0.1149425",
+          "amount": "2044.2682853"
+        },
+        {
+          "price_r": {
+            "n": 45977,
+            "d": 400000
+          },
+          "price": "0.1149425",
+          "amount": "29.3189995"
+        },
+        {
+          "price_r": {
+            "n": 23,
+            "d": 200
+          },
+          "price": "0.1150000",
+          "amount": "240.0000000"
+        },
+        {
+          "price_r": {
+            "n": 575001,
+            "d": 5000000
+          },
+          "price": "0.1150002",
+          "amount": "825.0100000"
+        },
+        {
+          "price_r": {
+            "n": 28761,
+            "d": 250000
+          },
+          "price": "0.1150440",
+          "amount": "3548.7013587"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 43305041
+          },
+          "price": "0.1154600",
+          "amount": "1399.9765503"
+        },
+        {
+          "price_r": {
+            "n": 5773,
+            "d": 50000
+          },
+          "price": "0.1154600",
+          "amount": "193.4740266"
+        },
+        {
+          "price_r": {
+            "n": 231,
+            "d": 2000
+          },
+          "price": "0.1155000",
+          "amount": "2500.0000000"
+        },
+        {
+          "price_r": {
+            "n": 400000,
+            "d": 3459639
+          },
+          "price": "0.1156190",
+          "amount": "3288.3848093"
+        },
+        {
+          "price_r": {
+            "n": 115619,
+            "d": 1000000
+          },
+          "price": "0.1156190",
+          "amount": "3531.0528469"
+        },
+        {
+          "price_r": {
+            "n": 1157,
+            "d": 10000
+          },
+          "price": "0.1157000",
+          "amount": "2500.0000000"
+        },
+        {
+          "price_r": {
+            "n": 2500000,
+            "d": 21551687
+          },
+          "price": "0.1160002",
+          "amount": "2751.3522477"
+        },
+        {
+          "price_r": {
+            "n": 580001,
+            "d": 5000000
+          },
+          "price": "0.1160002",
+          "amount": "963.0100000"
+        },
+        {
+          "price_r": {
+            "n": 1160333,
+            "d": 10000000
+          },
+          "price": "0.1160333",
+          "amount": "0.4860183"
+        },
+        {
+          "price_r": {
+            "n": 1160857,
+            "d": 10000000
+          },
+          "price": "0.1160857",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 1814,
+            "d": 15625
+          },
+          "price": "0.1160960",
+          "amount": "6.6626732"
+        },
+        {
+          "price_r": {
+            "n": 1161131,
+            "d": 10000000
+          },
+          "price": "0.1161131",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 116197,
+            "d": 1000000
+          },
+          "price": "0.1161970",
+          "amount": "3513.4882923"
+        },
+        {
+          "price_r": {
+            "n": 1162503,
+            "d": 10000000
+          },
+          "price": "0.1162503",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 42999989
+          },
+          "price": "0.1162791",
+          "amount": "219.1662664"
+        },
+        {
+          "price_r": {
+            "n": 1162791,
+            "d": 10000000
+          },
+          "price": "0.1162791",
+          "amount": "34.5719997"
+        },
+        {
+          "price_r": {
+            "n": 46601,
+            "d": 400000
+          },
+          "price": "0.1165025",
+          "amount": "300.0000000"
+        },
+        {
+          "price_r": {
+            "n": 1250000,
+            "d": 10704071
+          },
+          "price": "0.1167780",
+          "amount": "2576.8966722"
+        },
+        {
+          "price_r": {
+            "n": 58389,
+            "d": 500000
+          },
+          "price": "0.1167780",
+          "amount": "3496.0078020"
+        },
+        {
+          "price_r": {
+            "n": 72993,
+            "d": 625000
+          },
+          "price": "0.1167888",
+          "amount": "0.0004915"
+        },
+        {
+          "price_r": {
+            "n": 1169461,
+            "d": 10000000
+          },
+          "price": "0.1169461",
+          "amount": "1.0000018"
+        },
+        {
+          "price_r": {
+            "n": 1169669,
+            "d": 10000000
+          },
+          "price": "0.1169669",
+          "amount": "1.0000000"
+        },
+        {
+          "price_r": {
+            "n": 500000,
+            "d": 4273497
+          },
+          "price": "0.1170002",
+          "amount": "2544.3893669"
+        },
+        {
+          "price_r": {
+            "n": 585001,
+            "d": 5000000
+          },
+          "price": "0.1170002",
+          "amount": "3000.0100000"
+        },
+        {
+          "price_r": {
+            "n": 46833,
+            "d": 400000
+          },
+          "price": "0.1170825",
+          "amount": "324.5574694"
+        },
+        {
+          "price_r": {
+            "n": 1250000,
+            "d": 10650807
+          },
+          "price": "0.1173620",
+          "amount": "2894.0779454"
+        },
+        {
+          "price_r": {
+            "n": 58681,
+            "d": 500000
+          },
+          "price": "0.1173620",
+          "amount": "3478.6114680"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 84999971
+          },
+          "price": "0.1176471",
+          "amount": "25.1029123"
+        },
+        {
+          "price_r": {
+            "n": 1176471,
+            "d": 10000000
+          },
+          "price": "0.1176471",
+          "amount": "28.6449994"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 84745763
+          },
+          "price": "0.1180000",
+          "amount": "2879.5442827"
+        },
+        {
+          "price_r": {
+            "n": 59,
+            "d": 500
+          },
+          "price": "0.1180000",
+          "amount": "100.0000000"
+        },
+        {
+          "price_r": {
+            "n": 590001,
+            "d": 5000000
+          },
+          "price": "0.1180002",
+          "amount": "3000.0100000"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 84180187
+          },
+          "price": "0.1187928",
+          "amount": "36.5494614"
+        },
+        {
+          "price_r": {
+            "n": 10000000,
+            "d": 84033473
+          },
+          "price": "0.1190002",
+          "amount": "3225.7437895"
+        },
+        {
+          "price_r": {
+            "n": 595001,
+            "d": 5000000
+          },
+          "price": "0.1190002",
+          "amount": "3000.0100000"
+        },
+        {
+          "price_r": {
+            "n": 297619,
+            "d": 2500000
+          },
+          "price": "0.1190476",
+          "amount": "33.9359996"
+        },
+        {
+          "price_r": {
+            "n": 5953,
+            "d": 50000
+          },
+          "price": "0.1190600",
+          "amount": "9.4461020"
+        },
+        {
+          "price_r": {
+            "n": 5000000,
+            "d": 41883273
+          },
+          "price": "0.1193794",
+          "amount": "5769.1583465"
+        }
+      ],
+      "base": {
+        "asset_type": "native"
+      },
+      "counter": {
+        "asset_type": "credit_alphanum4",
+        "asset_code": "USDC",
+        "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+      }
+    }
+  },
+  "strictReceive": [
+    {
+      "url": "https://horizon.stellar.org/paths/strict-receive?source_assets=native&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&destination_amount=50.0000000",
+      "started": "2026-12-30T07:28:00.921Z",
+      "ended": "2026-12-30T07:28:01.720Z",
+      "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+      "ledger": 66264833,
+      "data": {
+        "_embedded": {
+          "records": [
+            {
+              "source_asset_type": "native",
+              "source_amount": "458.3799592",
+              "destination_asset_type": "credit_alphanum4",
+              "destination_asset_code": "USDC",
+              "destination_asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+              "destination_amount": "50.0000000",
+              "path": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://horizon.stellar.org/paths/strict-receive?source_assets=native&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&destination_amount=100.0000000",
+      "started": "2026-12-30T07:28:00.922Z",
+      "ended": "2026-12-30T07:28:01.726Z",
+      "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+      "ledger": 66264833,
+      "data": {
+        "_embedded": {
+          "records": [
+            {
+              "source_asset_type": "native",
+              "source_amount": "916.7818236",
+              "destination_asset_type": "credit_alphanum4",
+              "destination_asset_code": "USDC",
+              "destination_asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+              "destination_amount": "100.0000000",
+              "path": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://horizon.stellar.org/paths/strict-receive?source_assets=native&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&destination_amount=500.0000000",
+      "started": "2026-12-30T07:28:00.922Z",
+      "ended": "2026-12-30T07:28:01.732Z",
+      "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+      "ledger": 66264833,
+      "data": {
+        "_embedded": {
+          "records": [
+            {
+              "source_asset_type": "native",
+              "source_amount": "4584.8918348",
+              "destination_asset_type": "credit_alphanum4",
+              "destination_asset_code": "USDC",
+              "destination_asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+              "destination_amount": "500.0000000",
+              "path": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://horizon.stellar.org/paths/strict-receive?source_assets=native&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&destination_amount=1000.0000000",
+      "started": "2026-12-30T07:28:00.923Z",
+      "ended": "2026-12-30T07:28:01.733Z",
+      "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+      "ledger": 66264833,
+      "data": {
+        "_embedded": {
+          "records": [
+            {
+              "source_asset_type": "native",
+              "source_amount": "9170.0955383",
+              "destination_asset_type": "credit_alphanum4",
+              "destination_asset_code": "USDC",
+              "destination_asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+              "destination_amount": "1000.0000000",
+              "path": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://horizon.stellar.org/paths/strict-receive?source_assets=native&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&destination_amount=5000.0000000",
+      "started": "2026-12-30T07:28:00.925Z",
+      "ended": "2026-12-30T07:28:01.703Z",
+      "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+      "ledger": 66264833,
+      "data": {
+        "_embedded": {
+          "records": [
+            {
+              "source_asset_type": "native",
+              "source_amount": "45851.7251664",
+              "destination_asset_type": "credit_alphanum4",
+              "destination_asset_code": "USDC",
+              "destination_asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+              "destination_amount": "5000.0000000",
+              "path": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://horizon.stellar.org/paths/strict-receive?source_assets=native&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN&destination_amount=10000.0000000",
+      "started": "2026-12-30T07:28:00.925Z",
+      "ended": "2026-12-30T07:28:01.762Z",
+      "serverDate": "Wed, 30 Dec 2026 07:28:01 GMT",
+      "ledger": 66264833,
+      "data": {
+        "_embedded": {
+          "records": [
+            {
+              "source_asset_type": "native",
+              "source_amount": "91804.8475976",
+              "destination_asset_type": "credit_alphanum4",
+              "destination_asset_code": "USDC",
+              "destination_asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+              "destination_amount": "10000.0000000",
+              "path": []
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "initial": {
+    "50": "458.3799592",
+    "100": "916.7818236",
+    "500": "4584.8918348",
+    "1000": "9170.0955383",
+    "5000": "45851.7251664",
+    "10000": "91804.8475976"
+  },
+  "fixed": {
+    "50": "451.1250345",
+    "100": "902.2525643",
+    "500": "4511.2728026",
+    "1000": "9022.5481005",
+    "5000": "45112.7559777",
+    "10000": "90343.3028128"
+  },
+  "apr": "0.0701437",
+  "utilization": "0.8397631",
+  "app": "https://app.soroswap.finance/",
+  "scope": {
+    "soroban-only": [
+      "Soroswap",
+      "Aqua",
+      "Sushi",
+      "Curve"
+    ],
+    "all-routes": [
+      "Soroswap",
+      "Aqua",
+      "Sushi",
+      "SDEX",
+      "Curve"
+    ]
+  },
+  "fundingHours": 6,
+  "rebalanceBpsOnDebt": 1,
+  "guardXlm": "0.0502973",
+  "classicCycleExSwapXlm": "0.0029823"
+}

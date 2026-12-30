@@ -1,0 +1,11 @@
+window,size_usdc,scope,end_utc,axis_ledger,status,sold_xlm,selected_path,listed_ids_including_spares,previous_window,ids_in_both_lists,same_id_set,extra_vs_classic_bp,axis_shortfall_vs_bid_bp,axis_shortfall_vs_mid_bp,raw_file
+w06,25.0000000,routed,2026-12-29T14:51:53.354Z,66252882,success,231.2985432,XLM > USDC,3,,,,105.137289,,,raw/axis/w06/50-HALF.json.gz
+w06,10.0000000,direct,2026-12-29T14:50:21.756Z,66252863,success,92.1382069,XLM > USDC,2,,,,,4.249526,54.228109,raw/axis/w06/10000-OUT.json.gz
+w07,10.0000000,direct,2026-12-29T16:51:29.682Z,66254317,success,91.8062065,XLM > USDC,2,w06,2,1,,4.270142,54.248689,raw/axis/w07/50-OUT.json.gz
+w07,25.0000000,routed,2026-12-29T16:51:43.175Z,66254320,success,230.4652059,XLM > USDC,3,w06,3,1,80.389694,,,raw/axis/w07/50-HALF.json.gz
+w08,25.0000000,routed,2026-12-29T18:51:51.560Z,66255761,success,231.5326228,XLM > USDC,3,w07,3,1,92.100196,,,raw/axis/w08/50-HALF.json.gz
+w08,10.0000000,direct,2026-12-29T18:50:23.568Z,66255743,success,92.2314140,XLM > USDC,2,w07,2,1,,4.270479,54.248979,raw/axis/w08/10000-OUT.json.gz
+w09,10.0000000,direct,2026-12-30T07:28:09.915Z,66264835,success,92.0289102,XLM > USDC,2,w08,2,1,,4.270503,54.249059,raw/axis/w09/50-OUT.json.gz
+w09,25.0000000,routed,2026-12-30T07:28:22.385Z,66264838,success,231.0242682,XLM > USDC,3,w08,3,1,80.651748,,,raw/axis/w09/50-HALF.json.gz
+w10,25.0000000,routed,2026-12-30T09:31:53.609Z,66266320,success,230.3542339,XLM > USDC,3,w09,3,1,101.548702,,,raw/axis/w10/50-HALF.json.gz
+w10,10.0000000,direct,2026-12-30T09:30:28.874Z,66266303,success,91.7622738,XLM > USDC,2,w09,2,1,,4.248875,54.227891,raw/axis/w10/10000-OUT.json.gz

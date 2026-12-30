@@ -1,0 +1,57 @@
+Unborrow Dealer Economics
+XLM and USDC on Stellar Mainnet, 29-30 December 2026
+
+Original work
+
+The original research text, charts, selection and arrangement of data,
+and collection, modeling, verification and presentation code are licensed
+under the Apache License, Version 2.0. See LICENSE.
+
+Data and references
+
+Stellar Horizon (horizon.stellar.org) supplied Classic path quotes, order
+books and liquidity pool records. Stellar RPC via Gateway.fm
+(rpc.mainnet.stellar.gateway.fm) supplied ledger entries and network fee
+statistics. The reserve data describe the Blend Fixed V2.1 pool. The rate
+model refers to Blend Capital's blend-contracts-v2. Circle identifies the
+USDC issuer on Stellar.
+
+Soroswap (app.soroswap.finance) supplied the visible swap estimates,
+platform names, routing choices and interface text. The Soroswap API
+access check supplied no prices. The observed venue settings covered
+Soroswap, Aqua, Sushi, SDEX and Curve. Fee and routing references come
+from docs.soroswap.finance.
+
+AXIS Markets (api.axis.markets) supplied route responses, order references
+and backed order book depth. AXIS documentation supplied the fee examples.
+
+Historical repayment, withdrawal and Guard fee inputs come from
+momimba/unborrow at revision 2d80c667ca987d04a680eda055b18244e30f4e4e.
+See raw/fee_inputs.json for the source records and document hashes.
+METHOD.md identifies the sources, protocol specifications and assumptions.
+The raw directory preserves the sampled responses and their context.
+
+Design and typefaces
+
+Unborrow Guard Research and Unborrow RWA Exit Feasibility provided the
+visual references. The Unborrow mark identifies the project.
+
+The PDF embeds document subsets of the following typefaces under the
+SIL Open Font License, Version 1.1 (https://openfontlicense.org/).
+
+Overused Grotesk 0.600, Regular and Medium
+Copyright (c) 2023-2026, Bao Nguyen (RandomMaerks).
+
+LT Superior Mono 2.001, Regular, designed by Daniel Lyons
+Copyright (c) 2024, LyonsType. LT Superior Mono is a Reserved Font Name.
+
+The package contains no standalone font files.
+
+Scope
+
+Stellar is a trademark of the Stellar Development Foundation.
+Third-party data, response text, fonts, software, linked materials and
+marks retain their respective terms. This package grants no additional
+rights in them or in the underlying Unborrow project. No endorsement is
+implied. The quotes and modeled scenarios establish neither execution
+nor borrower demand.

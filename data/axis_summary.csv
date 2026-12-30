@@ -1,0 +1,7 @@
+debt_usdc,not_sampled_n,sampled_n,matched_n,same_ledger_n,matched_same_ledger_n,matched_same_ledger_both_unfeasible_n,routed_success_n,routed_unfeasible_n,routed_rejected_n,routed_errors_n,routed_matched_success_n,routed_xlm,routed_extra_vs_classic_bp,direct_success_n,direct_unfeasible_n,direct_rejected_n,direct_errors_n,direct_matched_success_n,direct_xlm,direct_extra_vs_classic_bp,classic_xlm,soroban_only_xlm,all_routes_xlm,backed_bid_xlm,backed_bid_usdc,visible_bid_gap_usdc,bid_to_target_pct,classic_spread_bp,axis_spread_bp
+50,5,5,5,4,4,4,0,5,0,0,0,,,0,5,0,0,0,,,457.9492666,458.5935181,458.4072158,425.3403501,45.7708044,4.2291956,91.541609,10.886884,99.999795
+100,5,5,5,3,3,3,0,5,0,0,0,,,0,5,0,0,0,,,916.2437249,917.2448238,917.1599686,425.3403501,45.7708044,54.2291956,45.770804,7.892982,99.999795
+500,5,5,5,4,4,4,0,5,0,0,0,,,0,5,0,0,0,,,4583.9466368,4588.5369408,4588.5305834,425.3403501,45.7708044,454.2291956,9.154161,11.920245,99.999795
+1000,5,5,5,1,1,1,0,5,0,0,0,,,0,5,0,0,0,,,9170.2899576,9182.8625013,9179.3922719,425.3403501,45.7708044,954.2291956,4.577080,11.920245,99.999795
+5000,5,5,5,3,3,3,0,5,0,0,0,,,0,5,0,0,0,,,45851.5577051,46051.1587899,45897.4092628,425.3403501,45.7708044,4954.2291956,0.915416,11.920245,99.999795
+10000,5,5,5,3,3,3,0,5,0,0,0,,,0,5,0,0,0,,,91807.3680795,92411.0373769,91897.9983507,425.3403501,45.7708044,9954.2291956,0.457708,10.659632,99.999795

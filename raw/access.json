@@ -1,0 +1,17 @@
+{
+  "test_utc_server": "2026-12-29T08:40:14Z",
+  "url": "https://api.soroswap.finance/quote?network=mainnet",
+  "request": {
+    "method": "POST",
+    "assetIn": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+    "assetOut": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+    "amount": "4200000000",
+    "tradeType": "EXACT_IN",
+    "protocols": ["soroswap","aqua","sushi","comet","curve","sdex"]
+  },
+  "anonymous_response": {"http": 401, "code": "MISSING_CREDENTIAL"},
+  "price_source": "https://app.soroswap.finance/",
+  "settings_verified_utc": "2026-12-29T08:42:05Z",
+  "verification": "The public Swap form showed Soroswap, Aqua, Sushi, SDEX and Curve. Auto slippage was selected. The USDC contract search resolved to USD Coin. Selecting Buy USDC returned Expected input. Selecting Sell XLM returned Expected output. No wallet was connected.",
+  "used_for_pricing": "Only visible website quotes, without any API credential. The anonymous API access check was excluded."
+}

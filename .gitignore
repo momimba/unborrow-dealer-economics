@@ -1,0 +1,11 @@
+# Temporary reports, intermediate font files and local dependencies
+/tmp/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+.env
+.env.*
+*.zip
+*.zip.tmp

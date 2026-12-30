@@ -1,0 +1,96 @@
+{
+  "commit": "2d80c667ca987d04a680eda055b18244e30f4e4e",
+  "repo": "https://github.com/momimba/unborrow",
+  "docs_sha256": {
+    "market-fit.md": "7f77e7421f8c8122ec3d6e3461d8d085223c8a63ec667387856b16969ba626e3",
+    "market-fit/sensitivity.md": "8f106680674d7f06c200bb6dfd97d7fba3df501e22974f838ec2ce53235d8aaa",
+    "market-fit/method.md": "011bad5b4caf142c8ad7e1f63b14c8c203ff800d59f0b422c457e0556d5d720b",
+    "market-fit/model.mjs": "696f40bfc6e84e550ef5f7094ebbf82f9230d4ad94d5a7a78c3d2599e9286694",
+    "market-fit/history.json": "cc1528fb47f71ee40723c181541bba34770fdf0a9977db447ed81d7aa33dd7dc",
+    "market-fit/fee-proxy.json": "aef0607f8a052628287b4fa401bd81443af8ee4c15abfceaf25d462b57762e17",
+    "evidence/rfq-v21.json": "1365561937fb0b9740039527d4a6d05c8b10ed90e016ae8aeb33d76a6d9b14d2"
+  },
+  "mainnet_historical_stroops": {
+    "repay": [
+      14284,
+      99586,
+      17037,
+      16435
+    ],
+    "withdraw_collateral": [
+      13010,
+      13087,
+      13087,
+      15802
+    ]
+  },
+  "guard_v21_testnet_ledger_and_net_xlm": [
+    [
+      6483877,
+      "0.2957751"
+    ],
+    [
+      6483917,
+      "0.0504535"
+    ],
+    [
+      6483966,
+      "0.0505363"
+    ],
+    [
+      6484077,
+      "0.0511073"
+    ],
+    [
+      6484103,
+      "0.0503341"
+    ],
+    [
+      6484129,
+      "0.0503250"
+    ],
+    [
+      6484151,
+      "0.0502972"
+    ],
+    [
+      6484177,
+      "0.0503341"
+    ],
+    [
+      6484200,
+      "0.0502973"
+    ],
+    [
+      6484225,
+      "0.0502937"
+    ],
+    [
+      6484249,
+      "0.0502846"
+    ],
+    [
+      6484272,
+      "0.0502661"
+    ],
+    [
+      6484294,
+      "0.0502351"
+    ],
+    [
+      6484316,
+      "0.0502349"
+    ],
+    [
+      6484338,
+      "0.0502350"
+    ]
+  ],
+  "legacy_testnet": {
+    "network": "Stellar Testnet",
+    "ledger": 6420845,
+    "debitStroops": "552216",
+    "refundStroops": "115978",
+    "stroops": "436238"
+  }
+}
